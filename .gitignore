@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+#Claude local file .claude
+.claude/
+
 # Claude Code local settings
 .claude/settings.local.json
 

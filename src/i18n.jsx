@@ -24,7 +24,6 @@ export const translations = {
     stackLabel: "Stack",
     about: {
       title: "About me",
-      photoPlaceholder: "Your photo here",
       paragraphs: [
         <>
           👋 Hi, I'm Jorge! I'm a <strong>Systems Engineer</strong> graduate at
@@ -100,7 +99,6 @@ export const translations = {
     stackLabel: "Tecnologías",
     about: {
       title: "Sobre mí",
-      photoPlaceholder: "Tu foto aquí",
       paragraphs: [
         <>
           👋 ¡Hola, soy Jorge! Soy graduado de{" "}

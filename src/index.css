@@ -185,12 +185,17 @@ section { position: relative; z-index: 1; padding: 5rem clamp(1.2rem, 6vw, 4rem)
 .about-photo {
   width: 200px; height: 200px;
   border-radius: 50%;
-  object-fit: cover;
+  overflow: hidden;
   background: var(--card);
   border: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: center;
   color: var(--muted); font-size: 0.85rem; text-align: center;
   margin: 0 auto;
+}
+.about-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% center;
 }
 .about-text p { margin-bottom: 1.2rem; color: var(--text); }
 .about-text strong { font-weight: 600; }
