@@ -13,7 +13,7 @@ export const experienceMeta = [
 
 export const projectMeta = [
   { href: "https://github.com/jorgenator/HunConjugation", color: "#ec4899" },
-  { href: "#", color: "#3b82f6" },
+  { href: "https://github.com/jorgenator/HunConjugationUI", color: "#3b82f6" },
 ];
 
 export const contactMeta = [
