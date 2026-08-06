@@ -1,23 +1,23 @@
-import { contacts } from '../data'
+import { contactMeta } from '../data'
 
-export default function Contact() {
+export default function Contact({ t }) {
   return (
     <section id="contact">
-      <h2 className="section-title">Contact me</h2>
+      <h2 className="section-title">{t.contactTitle}</h2>
       <div className="contact-card">
-        {contacts.map((contact) => (
+        {t.contacts.map((contact, i) => (
           <div key={contact.tag}>
             <span
               className="contact-tag"
               style={
-                contact.color
-                  ? { background: 'rgba(245,158,11,0.15)', color: contact.color }
+                contactMeta[i].color
+                  ? { background: 'rgba(245,158,11,0.15)', color: contactMeta[i].color }
                   : undefined
               }
             >
               {contact.tag}
             </span>
-            <div><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
+            <div><a href={`mailto:${contactMeta[i].email}`}>{contactMeta[i].email}</a></div>
           </div>
         ))}
       </div>

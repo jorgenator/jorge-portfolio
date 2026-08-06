@@ -78,10 +78,10 @@ const stackItems = [
   },
 ]
 
-export default function Stack() {
+export default function Stack({ t }) {
   return (
     <section id="stack" style={{ paddingBottom: '2rem' }}>
-      <div className="stack-label">Stack</div>
+      <div className="stack-label">{t.stackLabel}</div>
       <div className="stack-row">
         {stackItems.map((item) => (
           <div className="stack-tile" title={item.title} key={item.title}>

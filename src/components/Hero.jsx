@@ -1,28 +1,23 @@
-import { socials } from '../data'
+import { socialHrefs } from '../data'
 import { LinkedInIcon, GitHubIcon, EmailIcon, ChevronDownIcon } from './icons'
 
-const iconByLabel = {
-  LinkedIn: LinkedInIcon,
-  GitHub: GitHubIcon,
-  Email: EmailIcon,
-}
-
-export default function Hero() {
+export default function Hero({ t }) {
   return (
     <header className="hero" id="top">
       <h1 className="mono">Jorge Romero<span className="cursor">_</span></h1>
-      <p className="subtitle">Systems Engineer &amp; Business Student<br />Universidad Tecnológica de Panamá</p>
+      <p className="subtitle">{t.hero.subtitleLine1}<br />{t.hero.subtitleLine2}</p>
       <div className="socials">
-        {socials.map((social) => {
-          const Icon = iconByLabel[social.label]
-          return (
-            <a key={social.label} href={social.href} aria-label={social.label} title={social.label}>
-              <Icon />
-            </a>
-          )
-        })}
+        <a href={socialHrefs.linkedin} aria-label={t.ariaLabels.linkedin} title={t.ariaLabels.linkedin}>
+          <LinkedInIcon />
+        </a>
+        <a href={socialHrefs.github} aria-label={t.ariaLabels.github} title={t.ariaLabels.github}>
+          <GitHubIcon />
+        </a>
+        <a href={socialHrefs.email} aria-label={t.ariaLabels.email} title={t.ariaLabels.email}>
+          <EmailIcon />
+        </a>
       </div>
-      <a href="#about" className="scroll-hint" aria-label="Scroll down">
+      <a href="#about" className="scroll-hint" aria-label={t.ariaLabels.scrollDown}>
         <ChevronDownIcon />
       </a>
     </header>

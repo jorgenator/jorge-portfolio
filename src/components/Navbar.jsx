@@ -1,35 +1,41 @@
-import { navLinks } from '../data'
 import { MenuIcon } from './icons'
 
-export default function Navbar({ dark, onToggleTheme, menuOpen, onToggleMenu, onCloseMenu }) {
+export default function Navbar({ t, dark, onToggleTheme, lang, onToggleLang, menuOpen, onToggleMenu, onCloseMenu }) {
   return (
     <>
       <nav>
         <span className="brand">Jorge Romero</span>
         <div className="links">
           <div className="desktop-links links">
-            {navLinks.map((link) => (
+            {t.nav.map((link) => (
               <a key={link.href} href={link.href}>{link.label}</a>
             ))}
           </div>
           <button
+            className="lang-toggle"
+            onClick={onToggleLang}
+            aria-label={t.ariaLabels.toggleLanguage}
+          >
+            {lang === 'en' ? 'ES' : 'EN'}
+          </button>
+          <button
             className="theme-toggle"
             onClick={onToggleTheme}
-            aria-label="Toggle dark mode"
+            aria-label={t.ariaLabels.toggleDarkMode}
           >
             {dark ? '☀️' : '🌙'}
           </button>
           <button
             className="menu-btn"
             onClick={onToggleMenu}
-            aria-label="Open menu"
+            aria-label={t.ariaLabels.openMenu}
           >
             <MenuIcon />
           </button>
         </div>
       </nav>
       <div className={`mobile-menu${menuOpen ? ' open' : ''}`}>
-        {navLinks.map((link) => (
+        {t.nav.map((link) => (
           <a key={link.href} href={link.href} onClick={onCloseMenu}>{link.label}</a>
         ))}
       </div>

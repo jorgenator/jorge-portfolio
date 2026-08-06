@@ -1,13 +1,13 @@
-export default function About() {
+export default function About({ t }) {
   return (
     <section id="about">
-      <h2 className="section-title">About me</h2>
+      <h2 className="section-title">{t.about.title}</h2>
       <div className="container about-grid">
-        <div className="about-photo">Your photo here</div>
+        <div className="about-photo">{t.about.photoPlaceholder}</div>
         <div className="about-text">
-          <p>👋 Hi, I'm Jorge! I'm a <strong>Systems Engineer</strong> and Business student at the <strong>Universidad Tecnológica de Panamá</strong>.</p>
-          <p>🚀 I build things for the web — combining engineering and design to ship products end to end. I'm passionate about clean interfaces and solving real problems with code.</p>
-          <p>📈 Alongside engineering, I'm studying business, which shapes how I think about products, users, and the value they create.</p>
+          {t.about.paragraphs.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
         </div>
       </div>
     </section>
