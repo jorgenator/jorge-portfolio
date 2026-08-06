@@ -1,122 +1,156 @@
 export const translations = {
   en: {
-    code: 'en',
+    code: "en",
     nav: [
-      { label: 'About me', href: '#about' },
-      { label: 'Experience', href: '#experience' },
-      { label: 'Projects', href: '#projects' },
-      { label: 'Contact', href: '#contact' },
+      { label: "About me", href: "#about" },
+      { label: "Experience", href: "#experience" },
+      { label: "Projects", href: "#projects" },
+      { label: "Contact", href: "#contact" },
     ],
     ariaLabels: {
-      toggleDarkMode: 'Toggle dark mode',
-      toggleLanguage: 'Switch to Spanish',
-      openMenu: 'Open menu',
-      backToTop: 'Back to top',
-      scrollDown: 'Scroll down',
-      linkedin: 'LinkedIn',
-      github: 'GitHub',
-      email: 'Email',
+      toggleDarkMode: "Toggle dark mode",
+      toggleLanguage: "Switch to Spanish",
+      openMenu: "Open menu",
+      backToTop: "Back to top",
+      scrollDown: "Scroll down",
+      linkedin: "LinkedIn",
+      github: "GitHub",
+      email: "Email",
     },
     hero: {
-      subtitleLine1: 'Systems Engineer & Business Student',
-      subtitleLine2: 'Universidad Tecnológica de Panamá',
+      subtitleLine1: "Systems Engineer",
+      subtitleLine2: "Universidad Tecnológica de Panamá",
     },
-    stackLabel: 'Stack',
+    stackLabel: "Stack",
     about: {
-      title: 'About me',
-      photoPlaceholder: 'Your photo here',
+      title: "About me",
+      photoPlaceholder: "Your photo here",
       paragraphs: [
-        <>👋 Hi, I'm Jorge! I'm a <strong>Systems Engineer</strong> and Business student at the <strong>Universidad Tecnológica de Panamá</strong>.</>,
-        <>🚀 I build things for the web — combining engineering and design to ship products end to end. I'm passionate about clean interfaces and solving real problems with code.</>,
-        <>📈 Alongside engineering, I'm studying business, which shapes how I think about products, users, and the value they create.</>,
+        <>
+          👋 Hi, I'm Jorge! I'm a <strong>Systems Engineer</strong> graduate at
+          <strong>Universidad Tecnológica de Panamá</strong>.
+        </>,
+        <>
+          🚀 I build things for the web — combining engineering and design. I am
+          continuously improving the way I study, plan and built solutions.
+        </>,
+        <>
+          📈 Alongside engineering, I have studied business, which shapes how I
+          think about products, users, and the value they create.
+        </>,
       ],
     },
-    experienceTitle: 'Experience',
+    experienceTitle: "Recent Experience",
     experience: [
       {
-        role: 'Your role',
-        company: 'Company name',
-        period: 'Month Year - Present',
-        location: 'City, Country',
-        description: 'A short description of what you did in this role — the impact, the tech, the outcome.',
+        role: "IT Tech Support (External Consultant)",
+        company: "Banco General",
+        period: "July 2026 - Present",
+        location: "Panama City, Panama",
+        description:
+          "Participated in active Directory administration (user accounts, groups, permissions, and group policies), endpoint management across workstations and laptops, software installation and troubleshooting. Respond to user support requests, and keep systems secure, updated, and running smoothly to minimize downtime.",
       },
       {
-        role: 'Your role',
-        company: 'Company name',
-        period: 'Month Year - Month Year',
-        location: 'City, Country',
-        description: 'A short description of what you did in this role — the impact, the tech, the outcome.',
+        role: "IT Tech Support",
+        company: "UPS - United Parcel Service",
+        period: "August 2024 - May 2026",
+        location: "Budapest, Hungary",
+        description:
+          "Diagnosing and resolving hardware, software, and network issues, including administration with technologies such as Microsoft Intune, RSA multi-factor authentication, Zscaler VPN, and IBM Mainframe, keeping users and systems running smoothly.",
       },
     ],
-    projectsTitle: 'Projects',
+    projectsTitle: "Projects",
     projects: [
-      { name: 'Project One', tagline: 'Short tagline' },
-      { name: 'Project Two', tagline: 'Short tagline' },
+      {
+        name: "HunConjugation API",
+        tagline:
+          "API built from data scraped from Wiktionary to retrieve verb conjugations in Hungarian. #python",
+      },
+      {
+        name: "HunConjugation Practice API",
+        tagline:
+          "UI web program built for HunConjugation API to practice random retrieved verbs in Hungarian.\n #react",
+      },
     ],
-    contactTitle: 'Contact me',
-    contacts: [
-      { tag: 'PERSONAL' },
-      { tag: 'ACADEMIC' },
-    ],
+    contactTitle: "Contact me",
+    contacts: [{ tag: "PERSONAL" }, { tag: "ACADEMIC" }],
   },
   es: {
-    code: 'es',
+    code: "es",
     nav: [
-      { label: 'Sobre mí', href: '#about' },
-      { label: 'Experiencia', href: '#experience' },
-      { label: 'Proyectos', href: '#projects' },
-      { label: 'Contacto', href: '#contact' },
+      { label: "Sobre mí", href: "#about" },
+      { label: "Experiencia", href: "#experience" },
+      { label: "Proyectos", href: "#projects" },
+      { label: "Contacto", href: "#contact" },
     ],
     ariaLabels: {
-      toggleDarkMode: 'Cambiar modo oscuro',
-      toggleLanguage: 'Switch to English',
-      openMenu: 'Abrir menú',
-      backToTop: 'Volver arriba',
-      scrollDown: 'Desplázate hacia abajo',
-      linkedin: 'LinkedIn',
-      github: 'GitHub',
-      email: 'Correo',
+      toggleDarkMode: "Cambiar modo oscuro",
+      toggleLanguage: "Switch to English",
+      openMenu: "Abrir menú",
+      backToTop: "Volver arriba",
+      scrollDown: "Desplázate hacia abajo",
+      linkedin: "LinkedIn",
+      github: "GitHub",
+      email: "Correo",
     },
     hero: {
-      subtitleLine1: 'Ingeniero de Sistemas y Estudiante de Negocios',
-      subtitleLine2: 'Universidad Tecnológica de Panamá',
+      subtitleLine1: "Ingeniero de Sistemas",
+      subtitleLine2: "Universidad Tecnológica de Panamá",
     },
-    stackLabel: 'Tecnologías',
+    stackLabel: "Tecnologías",
     about: {
-      title: 'Sobre mí',
-      photoPlaceholder: 'Tu foto aquí',
+      title: "Sobre mí",
+      photoPlaceholder: "Tu foto aquí",
       paragraphs: [
-        <>👋 ¡Hola, soy Jorge! Soy <strong>Ingeniero de Sistemas</strong> y estudiante de Negocios en la <strong>Universidad Tecnológica de Panamá</strong>.</>,
-        <>🚀 Construyo cosas para la web — combinando ingeniería y diseño para lanzar productos de principio a fin. Me apasionan las interfaces limpias y resolver problemas reales con código.</>,
-        <>📈 Además de la ingeniería, estudio negocios, lo cual moldea cómo pienso en los productos, los usuarios y el valor que generan.</>,
+        <>
+          👋 ¡Hola, soy Jorge! Soy graduado de{" "}
+          <strong>Ingeniería en Sistemas</strong> en la{" "}
+          <strong>Universidad Tecnológica de Panamá</strong>.
+        </>,
+        <>
+          🚀 Construyo cosas para la web — combinando ingeniería y diseño.
+          Continuamente mejoro la forma en que estudio, planifico y construyo
+          soluciones.
+        </>,
+        <>
+          📈 Además de la ingeniería, he estudiado negocios, lo cual moldea
+          cómo pienso en los productos, los usuarios y el valor que generan.
+        </>,
       ],
     },
-    experienceTitle: 'Experiencia',
+    experienceTitle: "Experiencia Reciente",
     experience: [
       {
-        role: 'Tu puesto',
-        company: 'Nombre de la empresa',
-        period: 'Mes Año - Presente',
-        location: 'Ciudad, País',
-        description: 'Una breve descripción de lo que hiciste en este puesto — el impacto, la tecnología, el resultado.',
+        role: "Soporte Técnico de TI (Consultor Externo)",
+        company: "Banco General",
+        period: "Julio 2026 - Presente",
+        location: "Ciudad de Panamá, Panamá",
+        description:
+          "Participé en la administración de Active Directory (cuentas de usuario, grupos, permisos y políticas de grupo), gestión de endpoints en estaciones de trabajo y laptops, instalación de software y resolución de problemas. Respondo a solicitudes de soporte de los usuarios y mantengo los sistemas seguros, actualizados y funcionando correctamente para minimizar el tiempo de inactividad.",
       },
       {
-        role: 'Tu puesto',
-        company: 'Nombre de la empresa',
-        period: 'Mes Año - Mes Año',
-        location: 'Ciudad, País',
-        description: 'Una breve descripción de lo que hiciste en este puesto — el impacto, la tecnología, el resultado.',
+        role: "Soporte Técnico de TI",
+        company: "UPS - United Parcel Service",
+        period: "Agosto 2024 - Mayo 2026",
+        location: "Budapest, Hungría",
+        description:
+          "Diagnóstico y resolución de problemas de hardware, software y red, incluyendo administración de tecnologías como Microsoft Intune, autenticación multifactor RSA, VPN Zscaler e IBM Mainframe, manteniendo a los usuarios y sistemas funcionando sin contratiempos.",
       },
     ],
-    projectsTitle: 'Proyectos',
+    projectsTitle: "Proyectos",
     projects: [
-      { name: 'Proyecto Uno', tagline: 'Descripción breve' },
-      { name: 'Proyecto Dos', tagline: 'Descripción breve' },
+      {
+        name: "HunConjugation API",
+        tagline:
+          "API construida con datos extraídos de Wiktionary para obtener conjugaciones de verbos en húngaro. #python",
+      },
+      {
+        name: "HunConjugation Practice API",
+        tagline:
+          "Programa web con interfaz gráfica construido para HunConjugation API, para practicar verbos aleatorios en húngaro.\n #react",
+      },
     ],
-    contactTitle: 'Contáctame',
-    contacts: [
-      { tag: 'PERSONAL' },
-      { tag: 'ACADÉMICO' },
-    ],
+    contactTitle: "Contáctame",
+    contacts: [{ tag: "PERSONAL" }, { tag: "ACADÉMICO" }],
   },
-}
+};
