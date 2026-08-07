@@ -18,5 +18,5 @@ export const projectMeta = [
 
 export const contactMeta = [
   { email: "jorge.r2@proton.me" },
-  { email: "jorge@utp.ac.pa", color: "#f59e0b" },
+  { email: "jorge.romero@utp.ac.pa", color: "#f59e0b" },
 ];

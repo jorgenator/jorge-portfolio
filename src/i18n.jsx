@@ -66,7 +66,7 @@ export const translations = {
           "API built from data scraped from Wiktionary to retrieve verb conjugations in Hungarian. #python",
       },
       {
-        name: "HunConjugation Practice API",
+        name: "HunConjugation Practice UI",
         tagline:
           "UI web program built for HunConjugation API to practice random retrieved verbs in Hungarian.\n #react",
       },
@@ -111,8 +111,8 @@ export const translations = {
           soluciones.
         </>,
         <>
-          📈 Además de la ingeniería, he estudiado negocios, lo cual moldea
-          cómo pienso en los productos, los usuarios y el valor que generan.
+          📈 Además de la ingeniería, he estudiado negocios, lo cual moldea cómo
+          pienso en los productos, los usuarios y el valor que generan.
         </>,
       ],
     },
@@ -143,7 +143,7 @@ export const translations = {
           "API construida con datos extraídos de Wiktionary para obtener conjugaciones de verbos en húngaro. #python",
       },
       {
-        name: "HunConjugation Practice API",
+        name: "HunConjugation Practice UI",
         tagline:
           "Programa web con interfaz gráfica construido para HunConjugation API, para practicar verbos aleatorios en húngaro.\n #react",
       },
