@@ -70,6 +70,11 @@ export const translations = {
         tagline:
           "UI web program built for HunConjugation API to practice random retrieved verbs in Hungarian.\n #react",
       },
+      {
+        name: "Hungarian Diaspora after Trianon (1920)",
+        tagline:
+          "Analyzing the migration and territorial loss following the Treaty of Trianon. #data-analytics",
+      },
     ],
     contactTitle: "Contact me",
     contacts: [{ tag: "PERSONAL" }, { tag: "ACADEMIC" }],
@@ -146,6 +151,11 @@ export const translations = {
         name: "HunConjugation Practice UI",
         tagline:
           "Programa web con interfaz gráfica construido para HunConjugation API, para practicar verbos aleatorios en húngaro.\n #react",
+      },
+      {
+        name: "Diáspora húngara tras Trianon (1920)",
+        tagline:
+          "Analizando la migración y la pérdida territorial tras el Tratado de Trianon. #data-analytics",
       },
     ],
     contactTitle: "Contáctame",
